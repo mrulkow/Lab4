@@ -1,0 +1,379 @@
+---
+title: 'Stats 250: Lab 4 Assignment'
+author: "Your Name"
+date: "`r Sys.Date()`"
+geometry: margin=0.50in
+output:
+  pdf_document:
+    toc: true
+    toc_depth: 3
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+\newpage
+
+## Instructions
+
+Complete the Lab Exercises and In Your Own Words sections below. All lab assignments are out of 24 points with the following breakdown:
+
+- Lab Exercises (14 points): The seven exercises will be graded for correctness and are worth 2 points each. 
+
+- In Your Own Words (10 points): Two of these four questions will be graded for correctness and are worth 4 points each. The remaining two questions will be graded for completion and are worth 1 point each. The instructional team will decide which of the two questions will be evaluated for correctness after the assignment closes.
+
+Upon completion, follow the submission instructions at the bottom of this document. We encourage you to work on this assignment with a partner, but only active lab approach students (enrolled in the same lab section) may submit their work in pairs.
+
+
+## Background
+
+Open the file titled "Improving_Fuel_Efficiency" and read through the background, proposed design changes, and corresponding research questions. 
+
+You will load in the data for each design change below (in the Lab Exercises).
+
+Be sure to load in any required packages before completing the assignment below!
+
+```{r loadPackages}
+library(ggplot2)
+```
+
+
+
+## Lab Exercises (14 points)
+
+After reading the background above, complete the following lab exercises. Remember, these exercises are worth 2 points each and are graded for correctness.
+
+\newpage
+
+### Exercise 1
+
+For Exercises 1 and 2, you will analyze the first proposed change using the `accelerator` data set. In this data set, the accelerator proposal was implemented in 120 trucks and the fuel efficiency of these vehicles was recorded. Use the following code chunk to read in this data set. 
+
+```{r read_accelerator}
+load("accelerator.rda")
+```
+
+
+First, use `ggplot()` to create a histogram for the sample of fuel efficiency measurements. Be sure to provide an informative plot title and informative axis labels.
+
+```{r exercise1_histogram}
+# Replace this comment with your code
+
+```
+
+
+Then, compute numerical summaries that appropriately describe the center and spread of the distribution. 
+
+```{r exercise1_numerical_summaries}
+# Replace this comment with your code
+
+```
+
+
+Finally, use the histogram and numerical summaries to provide a thorough description for the distribution by commenting on the (1) shape, (2) center, and (3) spread. 
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### Exercise 2
+
+Run a hypothesis test to assess if the first proposed change improves the average fuel efficiency of the vehicle.  
+
+```{r exercise2_test}
+# Replace this comment with your code
+
+```
+
+Based on the p-value, identify the level of evidence the sample data provide in support of the alternative (not enough, some, strong, or very strong). Note: you do not need to write a full conclusion, simply write "not enough", "some", "strong", or "very strong".
+
+**Answer:** Replace this text with your answer.
+
+
+Compute the estimated effect size for the test above. You are welcome to use the code chunk below as a calculator - or you may compute the value outside of R and report your number below the code chunk. 
+
+```{r exercise2_estimated_effect_size}
+# Replace this comment with your code
+
+```
+
+**Estimated Effect Size:** Replace this text with your value.
+
+
+Based on the estimated effect size, do we expect this proposed change to yield a small, moderate, or large improvement in fuel efficiency? For your answer, simply write "small", "moderate", or "large".
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### Exercise 3
+
+For Exercises 3 and 4, you will analyze the second proposed change using the `fabric` data set. In this data set, the fabric proposal was implemented in 60 trucks and the fuel efficiency of these vehicles was recorded. Use the following code chunk to read in this data set. 
+
+```{r read_fabric}
+load("fabric.rda")
+```
+
+
+First, use `ggplot()` to create a histogram for the sample of fuel efficiency measurements. Be sure to provide an informative plot title and labels.
+
+```{r exercise3_histogram}
+# Replace this comment with your code
+
+```
+
+
+Then, compute numerical summaries that appropriately describe the center and spread of the plotted distribution. 
+
+```{r exercise3_numerical_summaries}
+# Replace this comment with your code
+
+```
+
+
+Finally, use the histogram and numerical summaries to provide a thorough description for the distribution by commenting on the (1) shape, (2) center, and (3) spread.  
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### Exercise 4
+
+Run a hypothesis test to assess if the second proposed change improves the average fuel efficiency of the vehicle.  
+
+```{r exercise4_test}
+# Replace this comment with your code
+
+```
+
+Based on the p-value, identify the level of evidence the sample data provide in support of the alternative (not enough, some, strong, or very strong). Note: you do not need to write a full conclusion, simply write "not enough", "some", "strong", or "very strong"!
+
+**Answer:** Replace this text with your answer.
+
+
+Compute the estimated effect size for the test above. You are welcome to use the code chunk below as a calculator - or you may compute the value outside of R and report your number below the code chunk. 
+
+```{r exercise4_estimated_effect_size}
+# Replace this comment with your code
+
+```
+
+**Estimated Effect Size:** Replace this text with your value.
+
+
+Based on the estimated effect size, do we expect this proposed change to yield a small, moderate, or large improvement in fuel efficiency? For your answer, simply write "small", "moderate", or "large".
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### Exercise 5
+
+For Exercise 5 , you will analyze the third proposed change using the `bedcap` data set. In this data set, the bed cap proposal was implemented in 20 trucks and the fuel efficiency of these vehicles was recorded. Use the following code chunk to read in this data set. 
+
+```{r read_bedcap}
+load("bedcap.rda")
+```
+
+First, use `ggplot()` to create a *dot plot* for the sample of fuel efficiency measurements. We recommend using a `binwidth` of 1. Be sure to provide an informative plot title and labels.
+
+```{r exercise5_dot_plot}
+# Replace this comment with your code
+
+```
+
+
+Next, run a hypothesis test to assess if the third proposed change improves the average fuel efficiency of the vehicle.  
+
+```{r exercise5_test}
+# Replace this comment with your code
+
+```
+
+Based on the p-value, identify the level of evidence the sample data provide in support of the alternative (not enough, some, strong, or very strong). Note: you do not need to write a full conclusion, simply write "not enough", "some", "strong", or "very strong"!
+
+**Answer:** Replace this text with your answer.
+
+
+Compute the estimated effect size for the test above. You are welcome to use the code chunk below as a calculator - or you may compute the value outside of R and report your number below the code chunk. 
+
+```{r exercise5_estimated_effect_size}
+# Replace this comment with your code
+
+```
+
+**Estimated Effect Size:** Replace this text with your value.
+
+
+Based on the estimated effect size, do we expect this proposed change to yield a small, moderate, or large improvement in fuel efficiency? For your answer, simply write "small", "moderate", or "large".
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### Exercise 6
+
+For Exercise 6, you will analyze the fourth proposed change using the `chassis` data set. In this data set, the chassis proposal was implemented in 5 trucks and the fuel efficiency of these vehicles was recorded. Use the following code chunk to read in this data set. 
+
+```{r read_chassis}
+load("chassis.rda")
+```
+
+
+First, run the code chunk below to view the values of the five fuel efficiency measurements. With such a small sample size, there is not much benefit in viewing the data. 
+
+```{r exercise6_results}
+sort(chassis$mpge)
+```
+
+
+Next, run a hypothesis test to assess if the fourth proposed change improves the average fuel efficiency of the vehicle.  
+
+```{r exercise6_test}
+# Replace this comment with your code
+
+```
+
+Based on the p-value, identify the level of evidence the sample data provide in support of the alternative (not enough, some, strong, or very strong). Note: you do not need to write a full conclusion, simply write "not enough", "some", "strong", or "very strong"!
+
+**Answer:** Replace this text with your answer.
+
+
+Compute the estimated effect size for the test above. You are welcome to use the code chunk below as a calculator - or you may compute the value outside of R and report your number below the code chunk. 
+
+```{r exercise6_estimated_effect_size}
+# Replace this comment with your code
+
+```
+
+**Estimated Effect Size:** Replace this text with your value.
+
+
+Based on the estimated effect size, do we expect this proposed change to yield a small, moderate, or large improvement in fuel efficiency? For your answer, simply write "small", "moderate", or "large".
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### Exercise 7
+
+An analyst at Ford notes that all four tests resulted in the same level of evidence in support of the alternative. They claim that the four proposed changes are all equally useful at improving the average fuel efficiency of the vehicle. Do you agree or disagree with this claim? Explain your decision.
+
+**Answer:** Replace this text with your answer
+
+
+
+\newpage
+
+## In Your Own Words (10 points)
+
+After completing the lab exercises above, complete the following four questions. Two of these questions will be selected by our instructional team to be graded for correctness - and will be worth 4 points each. The remaining two questions will be evaluated for completion - and will be worth 1 point each.
+
+
+### In Your Own Words 1
+
+Fill in the table below to summarize the test results of the four proposals. The results of the accelerator proposal have been filled in as an example. Please keep two decimal places for the sample means and three decimal places for the test statistics, p-values, and estimated effect sizes.
+
+**Answer:** 
+
+| Proposal    | n   | mu.hat | t     | p-value | d.hat |
+| :---------- | :-: | :----: | :---: | :-----: | :---: |
+| Accelerator | 120 | 72.49  | 2.326 | 0.011   | 0.212 |
+| Fabric      | XX  | XX.XX  | X.XXX | 0.XXX   | X.XXX |
+| Bed Cap     | XX  | XX.XX  | X.XXX | 0.XXX   | X.XXX |
+| Chassis     | X   | XX.XX  | X.XXX | 0.XXX   | X.XXX |
+
+
+
+\newpage
+
+### In Your Own Words 2
+
+Suppose you are an executive at Ford and had to choose between implementing one of the first two proposals (Accelerator or Fabric). Which would you choose and why? Your explanation should consider the estimated effectiveness and the proposal's real world implications.
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+### In Your Own Words 3
+
+Given the size of estimated effect size for the chassis proposal, Ford decided to extend its study. They tested the fuel efficiency for an additional 15 trucks with the chassis design change, quadrupling the original sample size. Suppose that this updated sample of 20 trucks resulted in the same mean and standard deviation as the original data above. 
+
+If the analysis was completed again using the updated data, which of the following results would be affected - and how? 
+
+Your answer for each of the following should be "increase", "decrease", or (roughly) "stay the same". No explanation is needed! 
+
+**The test statistic will:** Replace this text with your answer.
+
+**The p-value will:** Replace this text with your answer.
+
+**The estimated effect size will:** Replace this text with your answer.
+
+
+
+\newpage
+
+### In Your Own Words 4
+
+At highway speeds, the average noise level inside a moving vehicle is 46 decibels (dB). Ford sought to manufacture a truck that was quieter, on average, than this stated value. Four design proposals (A, B, C, and D) were studied (with differing sample sizes - noted in the plot). Their results are shown below. 
+
+Note: all four histograms share the same x-axis. 
+
+![](images/iyow4.jpeg)
+
+Which proposal(s), if any, will result in an estimated effect size that is roughly the same as Proposal A? Explain why. 
+
+**Answer:** Replace this text with your answer.
+
+
+
+\newpage
+
+## Submission Instructions
+
+Carefully follow the instructions below to properly submit your completed work.
+
+1. At the top of the document, updated the `author` field (in quotes!). *If you are submitting with a partner*, please include their name in the `author` field as well. Note: both names must appear in the same set of quotes (e.g., "John Smith and Jane Doe"). Do not change any of the other fields (title, date, output) at the top of the document.
+
+2. Click the **Knit** button. (*If you receive an error, check out the file titled "Tips_and_Common_Errors" found in the bottom right window.*)
+
+3. Click on the file titled `Lab4_Assignment.pdf` in the bottom right window and confirm that your work has knitted properly. 
+
+4. In the bottom right window, check the box next to `Lab4_Assignment.pdf`
+
+5. Click More > Export. Note: you may see a gear icon instead of "More".
+
+6. Click Download and save the file to your computer. Do not change the name of the file (Lab4_Assignment.pdf). 
+
+7. Head to Gradescope and navigate to the corresponding assignment. 
+
+8. Click "Submit PDF" and upload your saved `Lab4_Assignment.pdf` file. 
+
+9. Assign the pages of your document to the corresponding questions in Gradescope.
+
+10. Click "Submit". Confirm that the pages of your document match the corresponding questions in Gradescope.
+
+11. *If you are submitting with a partner*, click on "Group Members" at the bottom of the webpage. Search for your partner's name and click "Add".
+
+**Note:** only active lab approach students (enrolled in the same lab section) may submit their work in pairs.
+
+**Note:** you can resubmit as many times as needed until the posted deadline. 
+
+
+
